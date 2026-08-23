@@ -23,7 +23,7 @@
 
 ## Professional Profile
 
-I am a **Lead Project Manager at The Last Mile** with a technical background spanning software engineering, Salesforce, enterprise systems, systems integration, APIs, automation, artificial intelligence, data platforms, DevOps, and technical instruction.
+I am a **Project Manager Lead at The Last Mile** with a technical background spanning software engineering, Salesforce, enterprise systems, systems integration, APIs, automation, artificial intelligence, data platforms, DevOps, and technical instruction.
 
 My work focuses on the space between **business requirements and technical implementation**. I work across engineering, operations, programs, and leadership to design solutions, connect systems, improve development processes, automate workflows, and move technical initiatives from discovery through implementation.
 
