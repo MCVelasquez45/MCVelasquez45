@@ -6,6 +6,6 @@ Project Manager Lead at [The Last Mile](https://thelastmile.org), Salesforce adm
 
 **Stack:** Salesforce · TypeScript / JavaScript · React · Node.js · Python · MongoDB · Claude and MCP
 
-**Background:** Claude Corps hackathon winner (run through Accenture) · [@thelastmile](https://github.com/thelastmile) is a Claude Corps host organization · University of Phoenix · Phoenix, AZ
+**Background:** Claude Corps hackathon winner (run through Accenture) · [@thelastmile](https://github.com/thelastmile) is a Claude Corps host organization · University of Phoenix · Phoenix, AZ , Los Angeles's CA
 
 **More:** [mcvelasquez45.github.io](https://mcvelasquez45.github.io) · [LinkedIn](https://www.linkedin.com/in/mark-velasquez4545)
